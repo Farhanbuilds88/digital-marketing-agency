@@ -1,0 +1,146 @@
+
+.careers-hero{
+
+    padding-top: 120px; /* FIX NAVBAR OVERLAP */
+    padding-bottom: 80px;
+
+    text-align: center;
+
+    background: #111827;
+}
+
+.careers-hero h1{
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.careers-hero h1 span{
+    background: linear-gradient(135deg,#6c63ff,#00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.careers-hero p{
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* BENEFITS */
+
+.benefits{
+    padding: 80px 0;
+    background: #0f172a;
+}
+
+.benefit-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+.benefit-card{
+    background: rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.benefit-card:hover{
+    transform: translateY(-8px);
+}
+
+.benefit-card i{
+    font-size: 35px;
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+/* JOBS */
+
+.jobs{
+    padding: 80px 0;
+    background: #111827;
+}
+
+.jobs h2{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.job-list{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.job-card{
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.job-card:hover{
+    transform: translateY(-8px);
+}
+
+.job-card h3{
+    margin-bottom: 10px;
+}
+
+.job-card p{
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+.job-card span{
+    color: #00d4ff;
+    font-weight: 600;
+}
+
+/* CTA */
+
+.career-cta{
+    padding: 90px 0;
+    text-align: center;
+    background: #0f172a;
+}
+
+.career-cta h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.career-cta p{
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 992px){
+
+    .benefit-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .job-list{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px){
+
+    .careers-hero h1{
+        font-size: 38px;
+    }
+
+    .jobs h2,
+    .career-cta h2{
+        font-size: 30px;
+    }
+}

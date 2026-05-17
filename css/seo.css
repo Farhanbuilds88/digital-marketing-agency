@@ -1,0 +1,163 @@
+
+.seo-hero{
+    padding-top: 160px;
+    text-align: center;
+    background:
+    radial-gradient(circle at top left, rgba(0,212,255,0.15), transparent 40%),
+    #111827;
+}
+
+.seo-hero h1{
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.seo-hero p{
+    color: #cbd5e1;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* SEO INFO */
+
+.seo-info{
+    padding: 80px 0;
+    background: #0f172a;
+}
+
+.seo-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px;
+    align-items: center;
+}
+
+.seo-text h2{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.seo-text p{
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.seo-text ul{
+    list-style: none;
+    margin-top: 20px;
+}
+
+.seo-text ul li{
+    margin-bottom: 10px;
+    color: #d1d5db;
+}
+
+.seo-text ul li i{
+    color: #00d4ff;
+    margin-right: 10px;
+}
+
+/* IMAGE */
+
+.seo-image img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+/* BENEFITS */
+
+.seo-benefits{
+    padding: 80px 0;
+    background: #111827;
+    text-align: center;
+}
+
+.benefits-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.benefit-card{
+    background: rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+.benefit-card:hover{
+    transform: translateY(-10px);
+}
+
+.benefit-card i{
+    font-size: 35px;
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+/* PROCESS */
+
+.seo-process{
+    padding: 80px 0;
+    background: #0f172a;
+    text-align: center;
+}
+
+.process-steps{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.step{
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* CTA */
+
+.seo-cta{
+    padding: 80px 0;
+    text-align: center;
+    background: #111827;
+}
+
+.seo-cta h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 992px){
+
+    .seo-grid{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .benefits-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .process-steps{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 600px){
+
+    .seo-hero h1{
+        font-size: 36px;
+    }
+
+    .process-steps{
+        grid-template-columns: 1fr;
+    }
+}
+

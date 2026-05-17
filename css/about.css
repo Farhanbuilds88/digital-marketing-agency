@@ -1,0 +1,258 @@
+
+.about-hero{
+    padding-top: 170px; /* 🔥 increased gap from navbar */
+    padding-bottom: 80px;
+
+    background:
+    radial-gradient(circle at top left, rgba(108,99,255,0.18), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(0,212,255,0.12), transparent 40%),
+    #111827;
+}
+
+.about-hero-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    gap: 60px;
+}
+
+/* HERO TEXT */
+
+.about-hero-content h1{
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.about-hero-content h1 span{
+    background: linear-gradient(135deg,#6c63ff,#00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-hero-content p{
+    font-size: 17px;
+    color: #d1d5db;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    max-width: 550px;
+}
+
+/* =========================
+   FIX 2: IMAGE SIZE FIX (IMPORTANT)
+========================= */
+
+/* SAME SIZE FOR BOTH IMAGES */
+.about-hero-image img,
+.company-image img{
+    width: 100%;
+    max-width: 500px;   /* 🔥 equal size */
+    height: 350px;      /* 🔥 fixed equal height */
+    object-fit: cover;  /* keeps image clean */
+    border-radius: 20px;
+}
+
+/* HERO IMAGE ANIMATION */
+.about-hero-image img{
+    animation: floatImage 4s ease-in-out infinite;
+}
+
+/* =========================
+   COMPANY SECTION
+========================= */
+
+.company-section{
+    padding: 80px 0;
+    background: #0f172a;
+}
+
+.company-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 60px;
+    align-items: center;
+}
+
+.company-content h2{
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.company-content p{
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* FEATURES */
+
+.company-features{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.feature-box{
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.feature-box:hover{
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.08);
+}
+
+.feature-box i{
+    font-size: 22px;
+    color: #00d4ff;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   MISSION SECTION
+========================= */
+
+.mission-section{
+    padding: 80px 0;
+    background: #111827;
+}
+
+.mission-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+}
+
+.mission-card{
+    background: rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.mission-card:hover{
+    transform: translateY(-8px);
+}
+
+.mission-card i{
+    font-size: 35px;
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   STATS SECTION
+========================= */
+
+.stats-section{
+    padding: 80px 0;
+    background: #0f172a;
+}
+
+.stats-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.stat-box{
+    background: rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+.stat-box:hover{
+    transform: translateY(-5px);
+}
+
+.stat-box h2{
+    font-size: 40px;
+    color: #00d4ff;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   CTA SECTION
+========================= */
+
+.about-cta{
+    padding: 80px 0;
+    background:
+    radial-gradient(circle at center, rgba(108,99,255,0.15), transparent 50%),
+    #111827;
+    text-align: center;
+}
+
+.cta-container h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.cta-container p{
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 992px){
+
+    .about-hero-container,
+    .company-container{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-hero-content p{
+        margin: auto;
+        margin-bottom: 25px;
+    }
+
+    .company-features{
+        flex-direction: column;
+    }
+
+    .stats-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .about-hero-image img,
+    .company-image img{
+        height: 300px;
+        max-width: 100%;
+    }
+
+    .mission-container{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px){
+
+    .about-hero-content h1{
+        font-size: 40px;
+    }
+
+    .company-content h2{
+        font-size: 32px;
+    }
+
+    .stats-container{
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero-image img,
+    .company-image img{
+        height: 250px;
+    }
+}
+
